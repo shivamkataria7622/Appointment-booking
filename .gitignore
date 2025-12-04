@@ -1,0 +1,43 @@
+# Dependencies
+Frontend/node_modules/
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+
+# Environment variables
+backend/.env
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+Frontend/build/
+Frontend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
